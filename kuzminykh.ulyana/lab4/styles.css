@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+
+#travelsContainer {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid #999;
+    padding: 10px 15px;
+    width: 260px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+
+.small {
+    width: 50px;
+}
+
+.error {
+    color: red;
+}
