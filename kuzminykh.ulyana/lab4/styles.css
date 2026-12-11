@@ -6,9 +6,9 @@ body {
 }
 
 .travels-list {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
 .card {
