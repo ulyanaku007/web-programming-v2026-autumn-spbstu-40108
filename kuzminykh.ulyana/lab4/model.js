@@ -39,7 +39,7 @@ export function groupTravelsByCountryCount(travels) {
   const groups = {};
   for (const travel of travels) {
     const num = travel.visitedCount;
-    if (!groups[num]) groups[num] = [];
+    if (!groups[num]) {groups[num] = [];}
     groups[num].push(travel);
   }
   return groups;
@@ -63,7 +63,7 @@ export function groupTravelersByCountry(travels) {
   const groups = {};
   for (const travel of travels) {
     for (const country of travel.visitedCountries) {
-      if (!groups[country]) groups[country] = [];
+      if (!groups[country]) {groups[country] = [];}
       groups[country].push(travel.travelerName);
     }
   }

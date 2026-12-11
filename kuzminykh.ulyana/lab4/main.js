@@ -1,6 +1,6 @@
 import {
   Travel,
-  travelersVisitedMoreThan,
+  findTravelsAboveCountryCount,
   asyncAddTravel,
   asyncRemoveTravelById,
   asyncAddCountry,
@@ -16,10 +16,6 @@ function showMessage(text, isError) {
   const msg = document.getElementById('message');
   msg.textContent = text;
   msg.className = isError ? 'error' : '';
-}
-
-function findTravel(id) {
-  return travels.find((t) => t.id === id);
 }
 
 function renderTravels() {
